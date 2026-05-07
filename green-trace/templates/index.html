@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>GreenTrace AI</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<h1>🌱 Green-Trace AI System</h1>
+
+<form action="/predict" method="POST">
+
+<input type="number" name="fuel"
+placeholder="Fuel Usage" required>
+
+<input type="number" name="electricity"
+placeholder="Electricity Usage" required>
+
+<input type="number" name="waste"
+placeholder="Waste Generated" required>
+
+<button type="submit">Predict Emission</button>
+
+</form>
+
+{% if prediction %}
+
+<h2>Predicted Carbon Emission:
+{{ prediction }}</h2>
+
+{% endif %}
+
+</body>
+</html>
